@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Nuredin Kebede 👋
 
-<!--
-**nuredev55/nuredev55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Cybersecurity Professional
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in cybersecurity, Linux, networking, and information security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 My Goals
+- Develop strong cybersecurity fundamentals.
+- Improve my Linux and networking skills.
+- Build practical cybersecurity projects.
+- Become a professional cybersecurity specialist.
+
+## 🛠️ Skills & Technologies
+- HTML, CSS, JavaScript
+- Linux (Ubuntu)
+- Git & GitHub
+- Networking fundamentals
+- Cybersecurity fundamentals
+
+## 📚 Currently Learning
+- Git and GitHub
+- Linux administration
+- Computer networking
+- Cybersecurity fundamentals
+
+## 🚀 Projects
+- Cybersecurity Learning Journey
+- Personal Portfolio Website
+
+## 📫 Connect With Me
+- GitHub: https://github.com/nuredev55
+
+---
+
+*Learning every day. Building practical skills. Growing in cybersecurity.*

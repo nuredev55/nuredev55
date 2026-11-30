@@ -1,119 +1,150 @@
 
-<h1 align="center">Hi 👋, I'm Nuredin Kebede</h1>
-
-<h3 align="center">
-  Cybersecurity Enthusiast | Computer Science Student | Aspiring Security Professional
-</h3>
+<!-- ================= ANIMATED HEADER ================= -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Cybersecurity+Learner;Computer+Science+Student;Linux+Enthusiast;Future+Cybersecurity+Professional&center=true&width=600&height=50&color=00BFFF&vCenter=true&size=22">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001F3F,100:0077B6&height=200&section=header&text=Nuredin%20Kebede&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Linux%20%7C%20Computer%20Science&descAlignY=60&animation=fadeIn" width="100%" />
+</p>
+
+<!-- ================= TYPING ANIMATION ================= -->
+
+<h2 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Cybersecurity+Enthusiast;Computer+Science+Student;Linux+%7C+Programming+%7C+Security;Learning+Today%2C+Securing+Tomorrow." />
+</h2>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=0077B6&style=for-the-badge" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm Nuredin Kebede, a Computer Science student at **Jimma University**, passionate about technology, cybersecurity, and solving real-world problems.
+```bash
+┌──(nuredin㉿linux)-[~]
+└─$ whoami
 
-My primary focus is **Cybersecurity**. I'm continuously developing my technical knowledge and practical skills to become a professional in the cybersecurity field.
+Name       : Nuredin Kebede
+Education  : Computer Science Student
+University : Jimma University
+Focus      : Cybersecurity
+OS         : Linux (Ubuntu)
+Goal       : Cybersecurity Professional
+Status     : Learning and Building
+```
 
-- 🔐 Focused on Cybersecurity and Information Security.
-- 🐧 Working with Linux (Ubuntu).
-- 💻 Interested in programming and secure system development.
-- 🌐 Learning how networks, operating systems, and security technologies work.
-- 🧠 Passionate about problem-solving and analytical thinking.
-- 🤝 Believe in teamwork, collaboration, and continuous learning.
-- 🎯 Goal: Become a skilled Cybersecurity Professional.
+I'm a Computer Science student passionate about technology, cybersecurity, and solving real-world problems.
+
+My primary focus is **Cybersecurity**. I am continuously strengthening my technical foundation through programming, Linux, networking, and practical security learning.
+
+- 🔐 Passionate about cybersecurity and information security.
+- 🐧 Exploring Linux and operating system fundamentals.
+- 💻 Developing programming skills.
+- 🌐 Learning computer networking and web technologies.
+- 🧠 Interested in analytical thinking and problem-solving.
+- 🤝 Value teamwork and collaboration.
+- 🎯 Working towards becoming a cybersecurity professional.
 
 ---
 
-## 🛠️ Skills & Technologies
+## 🛠️ Tech Stack & Skills
 
 ### 🔐 Cybersecurity & Operating Systems
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=protonvpn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+<p align="center">
+  <img src="https://img.shields.io/badge/CYBERSECURITY-000000?style=for-the-badge&logo=protonvpn&logoColor=00BFFF" />
+  <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/UBUNTU-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
 </p>
 
 ### 💻 Programming Languages
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,java,cpp&theme=dark" />
 </p>
 
 ### 🌐 Web Technologies
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
 </p>
 
 ### 🧠 Professional Skills
 
-- Problem Solving
-- Teamwork & Collaboration
-- Analytical Thinking
-- Critical Thinking
-- Communication
-- Continuous Learning
+<p align="center">
+  <img src="https://img.shields.io/badge/Problem%20Solving-0077B6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Teamwork-005F73?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Analytical%20Thinking-023E8A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Continuous%20Learning-03045E?style=for-the-badge" />
+</p>
 
 ---
 
-## 🎯 Current Learning Focus
+## 🎯 My Cybersecurity Learning Journey
 
-I'm currently dedicating my learning journey to cybersecurity.
+```text
+CYBERSECURITY ROADMAP
 
-My areas of focus include:
+[✓] Computer Fundamentals
+[✓] Linux Fundamentals
+[✓] Programming Fundamentals
+[ ] Computer Networking
+[ ] Network Security
+[ ] Operating System Security
+[ ] Web Application Security
+[ ] Ethical Hacking Fundamentals
+[ ] Digital Forensics Fundamentals
+[ ] Security Operations
+[ ] Advanced Cybersecurity
+```
 
-- Cybersecurity Fundamentals
-- Computer Networking
-- Linux Administration
-- Operating System Fundamentals
-- Network Security
-- Web Security
-- Ethical Hacking Fundamentals
-- Security Tools and Technologies
-- Programming for Cybersecurity
+*This is my learning roadmap, not a claim that every topic is already mastered.*
 
 ---
 
-## 🚀 Projects & Practical Learning
+## 🚀 Projects & Practical Experience
 
-I believe that practical experience is essential for becoming a strong cybersecurity professional.
+I believe practical experience is essential for developing strong technical skills.
 
-I use GitHub to document my learning journey, share projects, and demonstrate my technical progress.
+I use GitHub to document my learning journey, share projects, and demonstrate my progress.
 
-Some areas I work on:
+Areas of interest:
 
-- 🔐 Cybersecurity Labs and Practical Exercises
-- 🐧 Linux Commands and Administration
-- 🌐 Networking and Security Fundamentals
-- 💻 Programming Projects
-- 📝 Technical Documentation and Learning Notes
+- 🔐 Cybersecurity learning labs and notes.
+- 🐧 Linux commands and administration.
+- 🌐 Networking and security fundamentals.
+- 💻 Programming projects.
+- 📝 Technical documentation.
+
+More projects will be added as I continue learning and building.
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true" height="165" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" />
+  <img width="65%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
 </p>
+
+---
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" />
+</p>
+
+<!-- Enable the snake animation using a GitHub Actions workflow. -->
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/YOUR_GITHUB_USERNAME">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -122,10 +153,13 @@ Some areas I work on:
 ---
 
 <h3 align="center">
-  "Learning Today, Securing Tomorrow." 🔐
+  🔐 LEARN. BUILD. PROTECT.
 </h3>
 
 <p align="center">
-  Thank you for visiting my GitHub profile!
+  <i>"Learning Today, Securing Tomorrow."</i>
 </p>
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,50:001F3F,100:000000&height=120&section=footer" width="100%" />
+</p>

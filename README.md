@@ -2,7 +2,7 @@
 <!-- ================= ANIMATED HEADER ================= -->
 
 </p>
-🌐 **Portfolio:** [Nuredin Kebede](https://nuredev55.github.io/portfolio/)
+🌐Portfolio: [Nuredin Kebede](https://nuredev55.github.io/portfolio/)
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001F3F,100:0077B6&height=200&section=header&text=Nuredin%20Kebede&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Linux%20%7C%20Computer%20Science&descAlignY=60&animation=fadeIn" width="100%" />
 </p>

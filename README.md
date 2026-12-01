@@ -1,10 +1,6 @@
 
 <!-- ================= ANIMATED HEADER ================= -->
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=nuredev55&label=PROFILE+VIEWS&color= blue&style=for-the-badge" alt="Profile views" />
-</p>
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=nuredev55&label=PROFILE+VIEWS&color=blue&style=for-the-badge" alt="Profile views" />
+
 </p>
 🌐 **Portfolio:** [Nuredin Kebede](https://nuredev55.github.io/portfolio/)
 <p align="center">
